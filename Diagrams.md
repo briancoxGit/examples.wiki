@@ -1,5 +1,7 @@
 Placeholder for example diagrams and other ideas...  
 
+
+```plantuml
 @startuml
 
 !define WEB_SERVERS node
@@ -126,3 +128,4 @@ CDN(cluster=CDN_COLOR) {
 DATABASE_CLUSTER <--> DATABASE_BACKUPS : Regular Backups
 
 @enduml
+```
